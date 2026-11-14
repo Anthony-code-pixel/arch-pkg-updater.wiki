@@ -12,3 +12,5 @@ You will be greeted by the program. The rest of instructions will be provided on
 
 Congratulations! You have just installed Arch Package Updater. For the best experience, from now on, all updates will be labeled, either feature updates or critical updates. Critical updates don't always have to be safety updates, it's just a ranking. I recommend you download a new updater after 2 feature updates or after 1 critical update to be always up to date with the latest features and patches.
 Enjoy! :)
+
+View: [Home](https://github.com/Anthony-code-pixel/arch-pkg-updater/wiki/)

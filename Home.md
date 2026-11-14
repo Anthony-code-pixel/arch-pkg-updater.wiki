@@ -9,4 +9,4 @@ This program is written in Bash, which means you can run it on multiple distribu
 And forks of these distributions, like SteamOS. Other distributions may work, but their compatibility is not confirmed.
 It updates all of those package managers at once. Only 2 instant agreements "y" are required for the program to take care of the rest and update all of those at once. The program will generate a readable summary of what was updated and if it failed or was successful.
 
-View: How to install Arch Package Updater?
+View: [How to install Arch Package Updater?](https://github.com/Anthony-code-pixel/arch-pkg-updater/wiki/How-to-install-Arch-Package-Updater%3F)
